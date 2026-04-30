@@ -1,0 +1,54 @@
+{
+  "models": {
+    "htn": {
+      "version": "1.0.0",
+      "status": "Research",
+      "trained_date": "2026-01-06 10:26:33",
+      "training_dataset": "MIMIC-IV HTN subset (PLACEHOLDER)",
+      "performance": {
+        "sensitivity": "TBD",
+        "specificity": "TBD",
+        "auc": "TBD",
+        "accuracy": "TBD"
+      },
+      "fda_cleared": false
+    },
+    "cvd": {
+      "version": "1.0.0",
+      "status": "Research",
+      "trained_date": "2026-01-06 10:26:33",
+      "training_dataset": "Framingham Heart Study subset (PLACEHOLDER)",
+      "performance": {
+        "sensitivity": "TBD",
+        "specificity": "TBD",
+        "auc": "TBD",
+        "accuracy": "TBD"
+      },
+      "fda_cleared": false
+    },
+    "t2d": {
+      "version": "1.0.0",
+      "status": "Research",
+      "trained_date": "2026-01-06 10:26:33",
+      "training_dataset": "NHANES T2D subset (PLACEHOLDER)",
+      "performance": {
+        "sensitivity": "TBD",
+        "specificity": "TBD",
+        "auc": "TBD",
+        "accuracy": "TBD"
+      },
+      "fda_cleared": false
+    }
+  },
+  "system": {
+    "inference_engine": "PyTorch + Scikit-learn",
+    "min_wearable_days": 7,
+    "inference_latency_ms": "<10",
+    "memory_mb": "~500"
+  },
+  "validation": {
+    "clinical_validation": "Planned",
+    "fda_submission": "Planned (510k)",
+    "target_clearance": "Q4 2026"
+  }
+}
